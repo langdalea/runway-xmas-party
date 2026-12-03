@@ -75,3 +75,15 @@ Don't put the codes in a group chat or one email with everyone on it.
 
 - Send the dietary requirements from the RSVP emails to Azabu.
 - Tally the award nominations. Winners get announced at dinner.
+
+## 5. After the event
+
+Once `eventEnd` in `docs/config.js` has passed, the site switches itself to a thank-you
+page: the RSVP banner, dress code, Secret Santa and venue maps disappear, the schedule
+and menu become "How the day went", and the awards lose their Nominate buttons.
+
+- To add a **Photos from the day** button, paste a link to the shared photos into
+  `photosUrl` in `docs/config.js`, then commit and push.
+- `docs/secret-santa-data.js` is reset to its placeholder. Delete your local
+  `secret-santa/assignments-PRIVATE.csv` once you no longer need anyone's code.
+- For next year, update the dates in `docs/config.js` (and clear `participants.txt`).

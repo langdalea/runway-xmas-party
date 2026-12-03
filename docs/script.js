@@ -142,6 +142,27 @@
     document.getElementById('rsvp').setAttribute('aria-labelledby', 'changes-title');
   }
 
+  // Once the party is over, the site becomes a thank-you keepsake: the
+  // [data-before-event] bits go and the [data-after-event] bits appear.
+  var eventOver = false;
+  function showAfterEvent() {
+    if (eventOver) return;
+    eventOver = true;
+    document.documentElement.classList.add('is-over');
+    document.querySelectorAll('[data-before-event], [data-before-deadline], [data-after-deadline]').forEach(function (el) { el.hidden = true; });
+    document.querySelectorAll('[data-after-event]').forEach(function (el) { el.hidden = false; });
+    document.querySelectorAll('[data-after-labelledby]').forEach(function (el) {
+      el.setAttribute('aria-labelledby', el.getAttribute('data-after-labelledby'));
+    });
+  }
+
+  if (config.photosUrl) {
+    document.querySelectorAll('[data-photos-link]').forEach(function (link) {
+      link.href = config.photosUrl;
+      link.hidden = false;
+    });
+  }
+
   function updateDeadline(now) {
     var left = RSVP_DEADLINE - now;
     var banner = document.querySelector('.deadline-banner');
@@ -165,7 +186,8 @@
 
   function tick() {
     var now = new Date();
-    updateDeadline(now);
+    if (now >= EVENT_END) showAfterEvent();
+    else updateDeadline(now);
     return tickCountdown(now);
   }
   if (tick()) {
