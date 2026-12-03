@@ -78,9 +78,9 @@ Don't put the codes in a group chat or one email with everyone on it.
 
 ## 5. After the event
 
-Once `eventEnd` in `docs/config.js` has passed, the site switches itself to a thank-you
-page: the RSVP banner, dress code, Secret Santa and venue maps disappear, the schedule
-and menu become "How the day went", and the awards lose their Nominate buttons.
+Once `eventEnd` in `docs/config.js` has passed, the site switches itself to a single
+thank-you screen: everything below the hero (schedule, menu, dress code, Secret Santa,
+awards, maps, RSVP) and the footer is hidden, and there's no scrolling.
 
 - To add a **Photos from the day** button, paste a link to the shared photos into
   `photosUrl` in `docs/config.js`, then commit and push.

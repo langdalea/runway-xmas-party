@@ -151,9 +151,6 @@
     document.documentElement.classList.add('is-over');
     document.querySelectorAll('[data-before-event], [data-before-deadline], [data-after-deadline]').forEach(function (el) { el.hidden = true; });
     document.querySelectorAll('[data-after-event]').forEach(function (el) { el.hidden = false; });
-    document.querySelectorAll('[data-after-labelledby]').forEach(function (el) {
-      el.setAttribute('aria-labelledby', el.getAttribute('data-after-labelledby'));
-    });
   }
 
   if (config.photosUrl) {

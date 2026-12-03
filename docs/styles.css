@@ -27,7 +27,6 @@
 
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 [hidden] { display: none !important; }
-.is-over .award-nominate { display: none; }
 
 body {
   margin: 0;
@@ -231,6 +230,25 @@ img, svg { display: block; }
 }
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+.hero-signoff { font-weight: 800; font-size: 1.1rem; margin: 1.2em 0 0; color: var(--ocean-deep); }
+
+/* After the event the whole site is just this one screen. */
+.is-over .hero {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 24px;
+  padding-bottom: 100px;
+}
+.is-over .hero-inner { width: 100%; }
+.is-over .hero-when { margin-bottom: .8em; }
+.is-over .hero-thanks { margin-bottom: .8em; }
+.is-over .hero-signoff { margin-top: .6em; }
+.is-over .hero-title { font-size: clamp(2.2rem, min(12vw, 8vh), 5.6rem); }
+.is-over .hero-flower--b { bottom: 70px; }
+.is-over .hero-flower--c { bottom: 80px; }
 
 .waves {
   position: absolute; left: 0; bottom: -1px;

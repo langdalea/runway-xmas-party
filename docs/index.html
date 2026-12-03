@@ -112,10 +112,10 @@
         Summer Christmas Party
       </h1>
       <p class="hero-thanks" data-before-event>A big thank you from Runway to the team for an amazing 2026. Let's celebrate a great year together.</p>
-      <p class="hero-thanks" data-after-event hidden>Thank you for an amazing 2026, team. Here's to an even better year ahead!</p>
+      <p class="hero-thanks" data-after-event hidden>Thank you for an amazing 2026, team. It was a pleasure celebrating the year with you all. Here's to an even better one ahead!</p>
       <p class="hero-when">
-        <strong>Wednesday 2 December 2026</strong><br>
-        3pm · Ubers from Runway, Newmarket
+        <strong>Wednesday 2 December 2026</strong><span data-before-event><br>
+        3pm · Ubers from Runway, Newmarket</span>
       </p>
 
       <div class="countdown" role="timer" aria-label="Countdown to 3pm, Wednesday 2 December">
@@ -133,8 +133,8 @@
       </div>
       <div class="hero-actions" data-after-event hidden>
         <a class="btn btn-rsvp" href="#photos" data-photos-link target="_blank" rel="noopener" hidden>Photos from the day <span aria-hidden="true">📸</span></a>
-        <a class="btn btn-ghost" href="#schedule">How the day went</a>
       </div>
+      <p class="hero-signoff" data-after-event hidden>See you next year! ☀️🎄</p>
     </div>
 
     <svg class="waves" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
@@ -156,15 +156,13 @@
     </div>
   </aside>
 
-  <main id="main">
+  <main id="main" data-before-event>
 
     <!-- ═════════ SCHEDULE ═════════ -->
-    <section class="section section--sand" id="schedule" aria-labelledby="schedule-title" data-after-labelledby="schedule-title-after">
+    <section class="section section--sand" id="schedule" aria-labelledby="schedule-title">
       <div class="container">
-        <p class="kicker" data-before-event>The plan</p>
-        <h2 id="schedule-title" data-before-event>One afternoon, Newmarket to Mission Bay</h2>
-        <p class="kicker" data-after-event hidden>The day</p>
-        <h2 id="schedule-title-after" data-after-event hidden>How the day went</h2>
+        <p class="kicker">The plan</p>
+        <h2 id="schedule-title">One afternoon, Newmarket to Mission Bay</h2>
 
         <ol class="timeline">
           <li class="tl-item reveal">
@@ -173,7 +171,7 @@
               <p class="tl-time">3:00pm</p>
               <h3>Ubers from the office to croquet</h3>
               <p class="tl-place">Runway · 18 Railway Street, Newmarket → St Heliers</p>
-              <p>We kick things off at the Runway office and jump in Ubers to St Heliers.<span data-before-event> Don't forget your Secret Santa gift (and your loudest shirt)!</span></p>
+              <p>We kick things off at the Runway office and jump in Ubers to St Heliers. Don't forget your Secret Santa gift (and your loudest shirt)!</p>
             </div>
           </li>
           <li class="tl-item reveal">
@@ -182,9 +180,8 @@
               <p class="tl-time">3:30pm</p>
               <h3>Croquet &amp; Secret Santa</h3>
               <p class="tl-place">St Heliers Bay Croquet Club · 20 The Parade, St Heliers</p>
-              <p data-before-event>Mallets at the ready! We've got the club's lawns for the afternoon. This is where we'll open our Secret Santa gifts, so bring yours along.</p>
-              <p data-after-event hidden>Mallets at the ready! We had the club's lawns for the afternoon, and opened our Secret Santa gifts there.</p>
-              <p class="tl-tip" data-before-event><span aria-hidden="true">👟</span> Wear flat, comfy shoes.</p>
+              <p>Mallets at the ready! We've got the club's lawns for the afternoon. This is where we'll open our Secret Santa gifts, so bring yours along.</p>
+              <p class="tl-tip"><span aria-hidden="true">👟</span> Wear flat, comfy shoes.</p>
             </div>
           </li>
           <li class="tl-item reveal">
@@ -193,8 +190,7 @@
               <p class="tl-time">Afterwards</p>
               <h3>Head to dinner together</h3>
               <p class="tl-place">St Heliers → Azabu Mission Bay</p>
-              <p data-before-event>We'll all head along to Mission Bay for dinner together.</p>
-              <p data-after-event hidden>We all headed along to Mission Bay for dinner together.</p>
+              <p>We'll all head along to Mission Bay for dinner together.</p>
             </div>
           </li>
           <li class="tl-item reveal">
@@ -203,17 +199,15 @@
               <p class="tl-time">5:30pm</p>
               <h3>Dinner in the courtyard</h3>
               <p class="tl-place">Azabu Mission Bay · 44 Tamaki Drive, Mission Bay</p>
-              <p data-before-event>Settle in for a set menu in the courtyard as the summer evening rolls in. Award winners get announced over dinner!</p>
-              <p data-after-event hidden>A set menu in the courtyard as the summer evening rolled in.</p>
+              <p>Settle in for a set menu in the courtyard as the summer evening rolls in. Award winners get announced over dinner!</p>
               <p><a class="tl-link" href="#menu">See the set menu <span aria-hidden="true">↓</span></a></p>
-              <p class="tl-note" data-before-event><strong>Dietary requirements?</strong> Email them to Aleisha with your RSVP so the set menu has you covered.</p>
+              <p class="tl-note"><strong>Dietary requirements?</strong> Email them to Aleisha with your RSVP so the set menu has you covered.</p>
             </div>
           </li>
         </ol>
 
         <div class="menu reveal" id="menu">
-          <p class="kicker" data-before-event>What's for dinner</p>
-          <p class="kicker" data-after-event hidden>What we ate</p>
+          <p class="kicker">What's for dinner</p>
           <h3 class="menu-title">Azabu omakase set menu</h3>
           <p class="menu-intro">A shared, tapas-style banquet served over several courses: some of Azabu's best and most popular dishes.</p>
           <div class="menu-courses">
@@ -248,13 +242,13 @@
               </ul>
             </div>
           </div>
-          <p class="menu-note" data-before-event><span aria-hidden="true">🥗</span> <strong>Dietary requirements?</strong> Email them through to Aleisha with your RSVP and we'll let Azabu know.</p>
+          <p class="menu-note"><span aria-hidden="true">🥗</span> <strong>Dietary requirements?</strong> Email them through to Aleisha with your RSVP and we'll let Azabu know.</p>
         </div>
       </div>
     </section>
 
     <!-- ═════════ DRESS CODE ═════════ -->
-    <section class="section section--print" id="dress-code" aria-labelledby="dress-title" data-before-event>
+    <section class="section section--print" id="dress-code" aria-labelledby="dress-title">
       <div class="container dress">
         <div class="dress-card reveal">
           <p class="kicker kicker--light">Dress code</p>
@@ -282,7 +276,7 @@
     </section>
 
     <!-- ═════════ SECRET SANTA ═════════ -->
-    <section class="section section--ocean" id="secret-santa" aria-labelledby="santa-title" data-before-event>
+    <section class="section section--ocean" id="secret-santa" aria-labelledby="santa-title">
       <div class="container">
         <p class="kicker kicker--light">Secret Santa</p>
         <h2 id="santa-title">Pre-loved presents only</h2>
@@ -361,8 +355,7 @@
         </svg>
         <p class="kicker">And the award goes to…</p>
         <h2 id="awards-title">The 2026 Runway Awards</h2>
-        <p class="lede" data-before-event>Nominations are totally optional. Tap <strong>Nominate</strong> on any award to email your pick to Aleisha (tell us who and why). Winners get announced at dinner at Azabu.</p>
-        <p class="lede" data-after-event hidden>Nominations are now closed. Congratulations to all our winners, and thank you for a brilliant year!</p>
+        <p class="lede">Nominations are totally optional. Tap <strong>Nominate</strong> on any award to email your pick to Aleisha (tell us who and why). Winners get announced at dinner at Azabu.</p>
 
         <ul class="award-grid">
           <li class="award reveal">
@@ -412,7 +405,7 @@
     </section>
 
     <!-- ═════════ VENUES ═════════ -->
-    <section class="section section--sand" id="venues" aria-labelledby="venues-title" data-before-event>
+    <section class="section section--sand" id="venues" aria-labelledby="venues-title">
       <div class="container">
         <p class="kicker">Getting there</p>
         <h2 id="venues-title">Find your way</h2>
@@ -446,7 +439,7 @@
     </section>
 
     <!-- ═════════ RSVP ═════════ -->
-    <section class="section section--rsvp" id="rsvp" aria-labelledby="rsvp-title" data-after-labelledby="thanks-title">
+    <section class="section section--rsvp" id="rsvp" aria-labelledby="rsvp-title">
       <div class="container rsvp">
         <div data-before-deadline>
           <p class="kicker kicker--light">RSVP</p>
@@ -474,29 +467,21 @@
           <a class="btn btn-rsvp btn-rsvp--xl" href="mailto:aleisha.langdale@runway.co.nz?subject=Change%20of%20plans" data-change-link>Email Aleisha</a>
         </div>
 
-        <div data-after-event hidden>
-          <p class="kicker kicker--light">Thank you</p>
-          <h2 id="thanks-title">What a day!</h2>
-          <p class="lede lede--light">Thanks for helping us wrap up 2026 in style. It was a pleasure celebrating the year with you all. Here's to an even better one ahead!</p>
-          <a class="btn btn-rsvp btn-rsvp--xl" href="#photos" data-photos-link target="_blank" rel="noopener" hidden>Photos from the day <span aria-hidden="true">📸</span></a>
-        </div>
-
-        <p class="form-help" data-before-event>
+        <p class="form-help">
           Button not opening your email? Send it to
           <strong class="email-address">aleisha.langdale@runway.co.nz</strong>
           <button class="copy-btn" type="button" data-copy-email aria-live="polite">Copy address</button>
         </p>
 
-        <p class="contact" data-before-event>Questions? Contact Aleisha Langdale – <a href="mailto:aleisha.langdale@runway.co.nz">aleisha.langdale@runway.co.nz</a></p>
+        <p class="contact">Questions? Contact Aleisha Langdale – <a href="mailto:aleisha.langdale@runway.co.nz">aleisha.langdale@runway.co.nz</a></p>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
+  <footer class="footer" data-before-event>
     <svg class="footer-flower" aria-hidden="true"><use href="#pohutukawa"/></svg>
     <img class="footer-logo" src="runway-logo.svg" alt="Runway" width="553" height="128">
-    <p data-before-event>Thank you for an amazing year, team. See you on Tamaki Drive! ☀️🎄</p>
-    <p data-after-event hidden>Thank you for an amazing year, team. See you next year! ☀️🎄</p>
+    <p>Thank you for an amazing year, team. See you on Tamaki Drive! ☀️🎄</p>
     <p class="footer-small">Wednesday 2 December 2026 · Runway → St Heliers Bay Croquet Club → Azabu Mission Bay</p>
     <a class="footer-top" href="#top">Back to top ↑</a>
   </footer>
